@@ -8,13 +8,11 @@ public class OrderService {
     private PaymentService paymentService;
 
     @Autowired
-    // we are saying while creating the object of OrderService pass the object of paymentService in the constructor, ioc container will do this
-    public OrderService(PaymentService paymentService){
+    public void setPaymentService(PaymentService paymentService){
         this.paymentService=paymentService;
     }
     public void placeOrder(){
         paymentService.pay();
         System.out.println("Order is placed");
     }
-
 }

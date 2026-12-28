@@ -5,12 +5,10 @@ import org.springframework.stereotype.Component;
 
 @Component
 public class OrderService {
+    @Autowired
     private PaymentService paymentService;
 
-    @Autowired
-    public void setPaymentService(PaymentService paymentService){
-        this.paymentService=paymentService;
-    }
+
     public void placeOrder(){
         paymentService.pay();
         System.out.println("Order is placed");

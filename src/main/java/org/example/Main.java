@@ -1,5 +1,6 @@
 package org.example;
 
+import org.example.Payement.User;
 import org.springframework.context.ApplicationContext;
 import org.springframework.context.annotation.AnnotationConfigApplicationContext;
 
@@ -10,5 +11,7 @@ public class Main {
         ApplicationContext context=new AnnotationConfigApplicationContext(AppConfig.class);
         OrderService orderService=context.getBean(OrderService.class);
         orderService.placeOrder();
+        User user=context.getBean(User.class);
+        System.out.println(user.getName());
     }
 }

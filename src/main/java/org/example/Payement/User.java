@@ -2,7 +2,7 @@ package org.example.Payement;
 
 import org.springframework.stereotype.Component;
 
-@Component
+
 public class User {
     private String name;
     private int age;

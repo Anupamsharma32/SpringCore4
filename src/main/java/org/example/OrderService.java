@@ -1,6 +1,6 @@
 package org.example;
 
-import org.springframework.beans.factory.annotation.Autowired;
+import org.example.Payement.PaymentService;
 import org.springframework.stereotype.Component;
 
 @Component
